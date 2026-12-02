@@ -27,4 +27,9 @@ App Store 正式版尚未上架；iOS 请用上方 TestFlight 入口。
 
 - macOS 源码  [https://github.com/KyleBing/wubi86-rime-ime-macos](https://github.com/KyleBing/wubi86-rime-ime-macos)
 - Windows 源码 [https://github.com/KyleBing/wubi86-rime-ime-windows](https://github.com/KyleBing/wubi86-rime-ime-windows)
+- iOS 源码 [https://github.com/magenta-maple/wubi86-rime-ime-ios](https://github.com/magenta-maple/wubi86-rime-ime-ios)
 - Android 源码 [https://github.com/KyleBing/wubi86-rime-ime-android](https://github.com/KyleBing/wubi86-rime-ime-android)
+
+<!-- -->
+
+- 文档 [https://github.com/KyleBing/wubi86-rime-ime-docs](https://github.com/KyleBing/wubi86-rime-ime-docs)
