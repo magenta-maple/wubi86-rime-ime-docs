@@ -67,6 +67,8 @@ https://kylebing.cn/wubi/portal/
 注册与管理后台：`https://kylebing.cn/wubi/manager/#/register`。  
 邀请码需先在 [注册与付费](/guide/register) 中按流程申请。说明站在 `/wubi/`，不要把说明站地址当成接口前缀。
 
+登录后可在各端查看仍有效的会话，并远程退出某一台设备，见 [登录设备](/guide/devices)。
+
 ## 五、删除同步数据与注销账号
 
 各端的「账户」页（iOS / macOS / Windows 输入法、码表助手、管理后台）都可以做这两件事：

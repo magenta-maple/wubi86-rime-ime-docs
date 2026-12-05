@@ -31,7 +31,8 @@ export default defineConfig({
       { text: '桌面端', link: '/desktop' },
       { text: '移动端', link: '/mobile' },
       { text: '痛点解决', link: '/pain' },
-      { text: '注册与同步', link: '/guide/lexicon' }
+      { text: '注册与同步', link: '/guide/lexicon' },
+      { text: '登录设备', link: '/guide/devices' }
     ],
     sidebar: {
       '/guide/': [
@@ -39,7 +40,8 @@ export default defineConfig({
           text: '注册与同步',
           items: [
             { text: '词库与同步', link: '/guide/lexicon' },
-            { text: '注册与付费', link: '/guide/register' }
+            { text: '注册与付费', link: '/guide/register' },
+            { text: '登录设备', link: '/guide/devices' }
           ]
         }
       ]

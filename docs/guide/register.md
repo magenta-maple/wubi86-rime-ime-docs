@@ -30,7 +30,7 @@
 
 管理后台入口：`https://kylebing.cn/wubi/manager/`。接口地址是 `https://kylebing.cn/wubi/portal/`；说明站在 `/wubi/`，不要把说明站地址当成接口前缀。
 
-登录后可在各端打开自动同步，或手动对比、合并、覆盖个人词库，规则见 [词库与同步](/guide/lexicon)。
+登录后可在各端打开自动同步，或手动对比、合并、覆盖个人词库，规则见 [词库与同步](/guide/lexicon)。多台设备同时登录时，可在 [登录设备](/guide/devices) 里查看会话并远程退出。
 
 ## 联系
 

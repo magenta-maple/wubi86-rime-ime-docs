@@ -6,7 +6,7 @@
 | --- | --- |
 | `docs/index.md` | 首页和打字示意 |
 | `docs/desktop.md` · `mobile.md` | 桌面端 / 移动端说明 |
-| `docs/guide/lexicon.md` · `register.md` | 词库同步与注册说明 |
+| `docs/guide/lexicon.md` · `register.md` · `devices.md` | 词库同步、注册与登录设备 |
 
 ```bash
 npm install
